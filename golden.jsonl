@@ -1,0 +1,12 @@
+{"ticket": "I need a copy of last month's VAT invoice for our accounting team.", "category": "Billing"}
+{"ticket": "We want to cancel our subscription before the next renewal date so we aren't billed again.", "category": "Billing"}
+{"ticket": "My credit card expired and the system won't let me update to a new payment method.", "category": "Billing"}
+{"ticket": "Can you prorate our upgrade from the Basic tier to the Enterprise plan?", "category": "Billing"}
+{"ticket": "Our webhook listener is returning a 500 Internal Server Error on every payload.", "category": "Technical"}
+{"ticket": "The checkout page freezes and throws a JavaScript console error when I click Pay Now.", "category": "Technical"}
+{"ticket": "Data syncing with Salesforce has been delayed by over 6 hours today.", "category": "Technical"}
+{"ticket": "The mobile app crashes immediately upon opening on iOS 18.", "category": "Technical"}
+{"ticket": "Please transfer workspace ownership from Sarah to my email address.", "category": "Account"}
+{"ticket": "I locked myself out after resetting my authenticator app and need my 2FA reset.", "category": "Account"}
+{"ticket": "How do I configure SAML SSO with Okta for my organization?", "category": "Account"}
+{"ticket": "I'd like to permanently delete my profile and wipe all personal data.", "category": "Account"}

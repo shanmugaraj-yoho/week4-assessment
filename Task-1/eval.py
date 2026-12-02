@@ -24,7 +24,7 @@ def run_eval(version: str):
         prompt = prompt_template.replace("{{ticket}}", item["ticket"])
         
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt,
             config=types.GenerateContentConfig(
                 temperature=0.0,
@@ -43,3 +43,4 @@ if __name__ == "__main__":
     v1_correct, total, v1_acc = run_eval("v1")
     v2_correct, _, v2_acc = run_eval("v2")
     print(f"Accuracy diff: +{v2_acc - v1_acc}% ({v1_correct}/{total} -> {v2_correct}/{total})")
+
